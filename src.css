@@ -11,7 +11,7 @@ header, .poll-heading { display: flex; justify-content: space-between; align-ite
 header { padding-bottom: 20px; border-bottom: 1px solid #dcd2bd; }
 .brand { display: inline-flex; align-items: center; gap: 8px; color: inherit; text-decoration: none; font-weight: 800; }
 .brand span { background: #f8d877; display: grid; width: 36px; height: 36px; place-items: center; border-radius: 12px; }
-.date, #total, footer, #status { color: #605641; font-size: .9rem; margin: 0; }
+.date, #total, #status { color: #605641; font-size: .9rem; margin: 0; }
 .intro { margin-block: clamp(46px, 8vw, 86px) 32px; }
 h1 { margin: 0 0 .14em; font: 700 clamp(3.25rem, 11vw, 6.6rem)/.97 Georgia, serif; letter-spacing: -.08em; }
 h1 em { color: #a83c26; font-weight: inherit; }
@@ -44,7 +44,6 @@ h2 { font-size: 1.05rem; margin: 0; }
 .bar { height: 5px; border-radius: 5px; background: #eee4cf; overflow: hidden; }
 .bar i { display: block; height: 100%; width: 0; background: #aa432c; border-radius: inherit; transition: width .28s ease; }
 #status { min-height: 1.3em; line-height: 1.4; }
-footer { margin-top: 15px; }
 @media (max-width: 380px) { main { width: calc(100% - 1.25rem); } .poll { padding: 12px; } .choice { padding: 9px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 

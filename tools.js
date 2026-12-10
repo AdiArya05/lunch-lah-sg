@@ -123,7 +123,7 @@ function renderOrders() {
 }
 byId('checklist').addEventListener('submit', (event) => {
   event.preventDefault();
-  const field = event.currentTarget.elements.item;
+  const field = event.currentTarget.elements.namedItem('item');
   const name = field.value.trim();
   if (!name) return;
   orders.push({ name, done: false });
