@@ -48,34 +48,3 @@ h2 { font-size: 1.05rem; margin: 0; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
 
 .poll-footnote { margin: 13px 0 0; color: #605641; font-size: .875rem; }
-.toolbox { margin-top: 36px; }
-.toolbox h2 { margin-bottom: 10px; }
-.tool-list { display: grid; gap: 7px; }
-.toolbox details { padding: 12px 14px; border: 1px solid #e5dbc8; border-radius: 12px; background: #fffdf6; }
-.toolbox summary { cursor: pointer; font-weight: 700; }
-.toolbox details[open] summary { margin-bottom: 12px; }
-.toolbox p { margin: 0 0 12px; }
-.toolbox label { display: flex; gap: 12px; justify-content: space-between; align-items: center; margin: 7px 0; max-width: 370px; }
-.toolbox form label { display: block; }
-.toolbox form input { display: block; margin-top: 5px; width: 100%; }
-.toolbox input, .toolbox select, .toolbox button {
-  padding: 6px 10px;
-  border: 1px solid #cdbb96;
-  border-radius: 8px;
-  color: inherit;
-  background: #fdf8eb;
-  font: inherit;
-}
-.toolbox input[type="number"] { width: 7rem; }
-.toolbox select { max-width: 65%; }
-.toolbox button { font-weight: 650; cursor: pointer; }
-.toolbox button:hover { background: #fff0c4; }
-.toolbox button:disabled { opacity: .55; cursor: default; }
-.toolbox output { display: block; margin-top: 10px; font-variant-numeric: tabular-nums; }
-.toolbox output:empty { display: none; }
-.toolbox .actions { display: flex; gap: 6px; margin-top: 8px; }
-#orders { list-style: none; padding: 0; margin-bottom: 0; }
-#orders li { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-#orders label { justify-content: start; overflow-wrap: anywhere; }
-#orders input { flex-shrink: 0; }
-#orders input:checked + span { text-decoration: line-through; color: #605641; }

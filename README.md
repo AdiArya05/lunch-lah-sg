@@ -1,15 +1,29 @@
-# Lunch Lah
+# Lunch Lah and seven standalone apps
 
-Lunch Lah is a daily Singapore hawker food poll. Pick one of four dishes and watch the shared tally move as others vote. The board resets at midnight Singapore time, and each browser gets one ballot per day.
+Each app runs at its own Vercel URL. All source is in this repository.
 
-The same app includes seven browser tools: lunch roulette, a bill splitter, a break timer, a kopi order builder, a walk-time estimate, an order checklist, and a queue counter.
+| App | Source | Production |
+| --- | --- | --- |
+| Lunch Lah | Repository root | [Open](https://lunch-lah-sg.vercel.app/) |
+| Lunch Roulette | `apps/lunch-roulette-lah` | [Open](https://lunch-roulette-lah.vercel.app/) |
+| Split Bill Lah | `apps/split-bill-lah` | [Open](https://split-bill-lah.vercel.app/) |
+| Break Timer | `apps/break-timer-lah` | [Open](https://break-timer-lah.vercel.app/) |
+| Kopi Order Builder | `apps/kopi-order-lah` | [Open](https://kopi-order-lah.vercel.app/) |
+| Walk Time | `apps/walk-time-lah` | [Open](https://walk-time-lah.vercel.app/) |
+| Order Checklist | `apps/order-list-lah` | [Open](https://order-list-lah.vercel.app/) |
+| Queue Tally | `apps/queue-tally-lah` | [Open](https://queue-tally-lah.vercel.app/) |
 
-The frontend uses Vite and Supabase JS. Supabase Postgres stores ballots, enforces one vote per browser ID per day, and returns aggregate results. Supabase Realtime refreshes the tally when a new vote is recorded.
+## Lunch Lah
 
-## Run it
+Pick one of four hawker favourites and watch the shared tally move as others vote. Supabase Postgres stores ballots and Supabase Realtime updates the tally. The poll resets daily at midnight Singapore time, with one ballot per browser per day.
 
 1. Run `db/schema.sql` in a Supabase project's SQL editor.
 2. Copy `.env.example` to `.env.local`, then set the project's URL and publishable key.
-3. Run `npm ci` followed by `npm run dev`. Run `npm run build` for a production build.
+3. Run `npm ci` and `npm run dev`. Run `npm run build` for the production output.
+4. For Vercel, use the Vite preset and set the two variables for Production.
 
-For Vercel, use the Vite preset and set the same two variables for Production.
+## Standalone apps
+
+The seven directories under `apps/` contain independent static apps. The small shared stylesheet and favicon are copied into the build output. No database or environment variables are needed.
+
+Run `npm run build:app -- <slug>` to prepare the app's Vercel build output. To publish an existing project, run `vercel link --cwd apps/<slug> --project <slug>`, then `vercel deploy --cwd apps/<slug> --prebuilt --prod`.

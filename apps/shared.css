@@ -1,0 +1,41 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #171a16;
+  background: #f7f5ee;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { --accent: #933e25; --tint: #f8e6d3; margin: 0; }
+body[data-theme="bill"] { --accent: #25614a; --tint: #e1f0e4; }
+body[data-theme="timer"] { --accent: #57488a; --tint: #ece5f8; }
+body[data-theme="kopi"] { --accent: #81502c; --tint: #f1e4d7; }
+body[data-theme="walk"] { --accent: #255c7a; --tint: #e4f0fa; }
+body[data-theme="orders"] { --accent: #76531c; --tint: #fbefcf; }
+body[data-theme="queue"] { --accent: #803658; --tint: #f8e4ee; }
+main { width: min(520px, calc(100% - 2rem)); margin: clamp(36px, 10vh, 105px) auto; }
+header { margin-bottom: 18px; }
+h1 { font: bold clamp(2.7rem, 8vw, 4.5rem)/1.03 Georgia, serif; letter-spacing: -.055em; color: var(--accent); margin: 0 0 10px; }
+p { margin: 0; line-height: 1.55; color: #514a3d; }
+section { background: #fffefa; border: 1px solid #e4dece; border-radius: 18px; padding: clamp(15px, 4vw, 24px); box-shadow: 0 8px 24px #2118070b; }
+label { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 8px 0; }
+input, button, select { font: inherit; border: 1px solid #d2c9b5; border-radius: 8px; padding: .55em .7em; background: #fffefa; color: inherit; }
+input[type="number"] { width: 7rem; }
+select { max-width: 65%; }
+button { background: var(--tint); color: var(--accent); font-weight: 700; cursor: pointer; transition: transform .14s ease; }
+button:active { transform: scale(.97); }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+output { display: block; font-weight: 700; margin-top: 14px; color: var(--accent); font-variant-numeric: tabular-nums; }
+output:empty { display: none; }
+#timer, #queue { font-size: 2.4rem; letter-spacing: -.04em; }
+#queue { margin-top: 0; }
+#timer-status { font-weight: normal; color: #514a3d; }
+form label { display: block; }
+form input { display: block; margin-top: 5px; width: 100%; }
+ul { list-style: none; margin-bottom: 0; padding: 0; }
+li { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+li label { justify-content: start; overflow-wrap: anywhere; }
+li input { flex-shrink: 0; }
+li input:checked + span { text-decoration: line-through; color: #514a3d; }
+@media (prefers-reduced-motion: reduce) { button { transition: none; } }

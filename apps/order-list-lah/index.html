@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Checklist</title>
+  <meta name="description" content="Track what everyone ordered and tick off each item as it arrives.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="orders">
+  <main>
+    <header>
+      <h1>Order Checklist</h1>
+      <p>Track what everyone ordered and tick off each item as it arrives.</p>
+    </header>
+    <section aria-label="Order Checklist controls">
+      <form id="checklist">
+      <label>Dish or drink <input name="item" autocomplete="off" maxlength="80" required></label>
+      <button>Add item</button>
+      </form>
+      <ul id="orders"></ul>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

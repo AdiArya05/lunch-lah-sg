@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Break Timer</title>
+  <meta name="description" content="Set a simple countdown for your lunch break.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="timer">
+  <main>
+    <header>
+      <h1>Break Timer</h1>
+      <p>Set a simple countdown for your lunch break.</p>
+    </header>
+    <section aria-label="Break Timer controls">
+      <label>Minutes <input id="minutes" type="number" min="1" max="60" step="1" value="10"></label>
+      <div class="actions"><button type="button" id="start">Start timer</button><button type="button" id="stop">Reset</button></div>
+      <output id="timer" role="timer" aria-label="Remaining time">10:00</output>
+      <output id="timer-status" aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queue Tally</title>
+  <meta name="description" content="Count the people waiting ahead of you in line.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="queue">
+  <main>
+    <header>
+      <h1>Queue Tally</h1>
+      <p>Count the people waiting ahead of you in line.</p>
+    </header>
+    <section aria-label="Queue Tally controls">
+      <output id="queue" aria-live="polite">0</output>
+      <div class="actions">
+      <button type="button" id="queue-less" aria-label="Remove one person">−</button>
+      <button type="button" id="queue-more" aria-label="Add one person">+</button>
+      <button type="button" id="queue-clear">Reset</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

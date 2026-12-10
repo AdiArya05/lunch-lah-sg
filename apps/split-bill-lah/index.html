@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Split Bill Lah</title>
+  <meta name="description" content="Split a Singapore dollar bill evenly, down to the cent.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="bill">
+  <main>
+    <header>
+      <h1>Split Bill Lah</h1>
+      <p>Split a Singapore dollar bill evenly, down to the cent.</p>
+    </header>
+    <section aria-label="Split Bill Lah controls">
+      <label>Bill (S$) <input id="bill" type="number" min="0" max="100000" step="0.01" value="24.00"></label>
+      <label>People <input id="people" type="number" min="1" max="100" step="1" value="3"></label>
+      <output id="split" aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

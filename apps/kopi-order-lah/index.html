@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kopi Order Builder</title>
+  <meta name="description" content="Choose how you like your kopi or teh and get the words to order it.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="kopi">
+  <main>
+    <header>
+      <h1>Kopi Order Builder</h1>
+      <p>Choose how you like your kopi or teh and get the words to order it.</p>
+    </header>
+    <section aria-label="Kopi Order Builder controls">
+      <label>Drink <select id="drink"><option>Kopi</option><option>Teh</option></select></label>
+      <label>Style <select id="style">
+      <option value="">Condensed milk</option><option value="O">Black with sugar</option>
+      <option value="O Kosong">Black without sugar</option><option value="C">Evaporated milk and sugar</option>
+      </select></label>
+      <label>Temperature <select id="temperature"><option value="">Hot</option><option value="Peng">Iced</option></select></label>
+      <output id="order" aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
