@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lunch Lah — Singapore's daily hawker poll</title>
-  <meta name="description" content="Pick your hawker lunch and see what Singapore is craving. A fresh poll every day.">
+  <meta name="description" content="Pick your hawker lunch, watch the live tally, and plan your lunch break with seven quick tools.">
   <meta property="og:title" content="Lunch Lah">
   <meta property="og:description" content="Pick your hawker lunch and watch the daily tally change live.">
   <meta name="theme-color" content="#f8f4e9">
@@ -30,8 +30,67 @@
       <p id="status" role="status">Connecting to the poll…</p>
       <noscript>Turn on JavaScript to vote and see the live tally.</noscript>
     </section>
-    <footer>Resets daily at midnight Singapore time.</footer>
+    <p class="poll-footnote">Resets daily at midnight Singapore time.</p>
+    <section class="toolbox" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">Lunch break tools</h2>
+      <div class="tool-list">
+        <details>
+          <summary>Lunch roulette</summary>
+          <p>Pick a dish at random.</p>
+          <button type="button" id="spin">Pick for me</button>
+          <output id="dish" aria-live="polite"></output>
+        </details>
+        <details>
+          <summary>Bill splitter</summary>
+          <label>Bill (S$) <input id="bill" type="number" min="0" max="100000" step="0.01" value="24.00"></label>
+          <label>People <input id="people" type="number" min="1" max="100" step="1" value="3"></label>
+          <output id="split" aria-live="polite"></output>
+        </details>
+        <details>
+          <summary>Break timer</summary>
+          <label>Minutes <input id="minutes" type="number" min="1" max="60" step="1" value="10"></label>
+          <div class="actions"><button type="button" id="start">Start timer</button><button type="button" id="stop">Reset</button></div>
+          <output id="timer" role="timer" aria-label="Remaining time">10:00</output>
+          <output id="timer-status" aria-live="polite"></output>
+        </details>
+        <details>
+          <summary>Kopi order builder</summary>
+          <label>Drink <select id="drink"><option>Kopi</option><option>Teh</option></select></label>
+          <label>Style <select id="style">
+            <option value="">Condensed milk</option><option value="O">Black with sugar</option>
+            <option value="O Kosong">Black without sugar</option><option value="C">Evaporated milk and sugar</option>
+          </select></label>
+          <label>Temperature <select id="temperature"><option value="">Hot</option><option value="Peng">Iced</option></select></label>
+          <output id="order" aria-live="polite"></output>
+        </details>
+        <details>
+          <summary>Walk time</summary>
+          <p>Estimate your walk at 4.5 km/h.</p>
+          <label>Distance (m) <input id="distance" type="number" min="0" max="50000" step="1" value="500"></label>
+          <output id="walking" aria-live="polite"></output>
+        </details>
+        <details>
+          <summary>Order checklist</summary>
+          <form id="checklist">
+            <label>Dish or drink <input name="item" autocomplete="off" maxlength="80" required></label>
+            <button>Add item</button>
+          </form>
+          <ul id="orders"></ul>
+        </details>
+        <details>
+          <summary>Queue counter</summary>
+          <p>Count the people waiting ahead of you.</p>
+          <output id="queue" aria-live="polite">0</output>
+          <div class="actions">
+            <button type="button" id="queue-less" aria-label="Remove one person">−</button>
+            <button type="button" id="queue-more" aria-label="Add one person">+</button>
+            <button type="button" id="queue-clear">Reset</button>
+          </div>
+        </details>
+      </div>
+    </section>
   </main>
   <script type="module" src="/src.js"></script>
+  <script type="module" src="/tools.js"></script>
 </body>
 </html>
